@@ -93,6 +93,36 @@
             </table>
         </section>
         <section>
+            <h1>Deixa la teva valoració</h1>
+            <form action ="" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Nom d'usuari" required>
+                <br></br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Correu de l'usuari" required>
+                <br></br>
+                <label for="selectIA">Quina IA vols valorar?</label>
+                <select name="selectIA" id="selectIA">
+                <option value="Elicit">Elicit</option>
+                <option value="Napkin AI">Napkin AI</option>
+                <option value="Recraft AI">Recraft AI</option>
+                </select>
+                <br></br>
+                <h3>Com valores aquesta IA?</h3>
+                <input type="radio" name="opcio" value="opcio"> Excel·lent
+                <input type="radio" name="opcio" value="opcio"> Bona
+                <input type="radio" name ="opcio" value="opcio">Millorable
+                <br></br>
+                <label for="Comentari">Deixa el teu comentari:</label>
+                <br></br>
+                <textarea id="comentari" name="comentari" rows="4" cols="50" placeholder="Escriu aquí la teva opinió..."></textarea>
+                <br></br>
+                <input type="checkbox" name="opcions" value="opcions">Vull rebre novetats sobre la IA
+                <br></br>
+                <input type="reset" value="Restableix">
+                <br></br>
+                <input type="button" value="Enviar">
+            </form>
         </section>
         <p><strong>Millors eines de IA</strong></p>
         <ol>
